@@ -418,6 +418,10 @@ body {
   display: block;
 }
 
+.hero-name-green {
+  color: #22c55e; /* 초록색 */
+}
+
 .hero-slogan {
   font-size: var(--font-size-xl);
   color: var(--color-text-secondary);

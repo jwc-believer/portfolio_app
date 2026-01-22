@@ -47,7 +47,7 @@ export default function Hero() {
           <p className="hero-greeting">안녕하세요</p>
           <h1 className="hero-name">
             <span className="hero-name-line">개발자</span>
-            <span className="hero-name-line">NJ입니다</span>
+            <span className="hero-name-line hero-name-green">J입니다</span>
           </h1>
           <p className="hero-slogan">
             사용자 경험을 중시하며<br />
